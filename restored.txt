@@ -1,0 +1,106 @@
+huffman.c:710:13: warning: data definition has no type or storage class
+             fclose(in);
+             ^~~~~~
+huffman.c:710:13: warning: type defaults to 'int' in declaration of 'fclose' [-Wimplicit-int]
+huffman.c:710:13: warning: parameter names (without types) in function declaration
+huffman.c:711:13: error: expected identifier or '(' before 'return'
+             return 3;
+             ^~~~~~
+huffman.c:712:9: error: expected identifier or '(' before '}' token
+         }
+         ^
+huffman.c:713:5: error: expected identifier or '(' before '}' token
+     }
+     ^
+huffman.c:715:18: error: initializer element is not constant
+     FILE *tmpc = tmpfile();
+                  ^~~~~~~
+huffman.c:716:5: error: expected identifier or '(' before 'if'
+     if (comp_bytes > 0) fwrite(comp_buf, 1, comp_bytes, tmpc);
+     ^~
+huffman.c:717:5: warning: data definition has no type or storage class
+     free(comp_buf);
+     ^~~~
+huffman.c:717:5: warning: type defaults to 'int' in declaration of 'free' [-Wimplicit-int]
+huffman.c:717:5: warning: parameter names (without types) in function declaration
+huffman.c:717:5: error: conflicting types for 'free'
+In file included from huffman.c:23:0:
+c:\mingw\include\stdlib.h:487:39: note: previous declaration of 'free' was here
+ _CRTIMP __cdecl __MINGW_NOTHROW  void free (void *);
+                                       ^~~~
+huffman.c:718:17: error: expected ')' before numeric constant
+     fseek(tmpc, 0, SEEK_SET);
+                 ^
+huffman.c:719:22: error: initializer element is not constant
+     BitReader* cbr = br_create(tmpc);
+                      ^~~~~~~~~
+huffman.c:721:23: error: 'outpath' undeclared here (not in a function)
+     FILE *out = fopen(outpath, "wb");
+                       ^~~~~~~
+huffman.c:722:5: error: expected identifier or '(' before 'if'
+     if (!out) {
+     ^~
+huffman.c:733:17: error: 'root' undeclared here (not in a function)
+     Node* cur = root;
+                 ^~~~
+huffman.c:735:5: error: expected identifier or '(' before 'while'
+     while (bits_read < comp_bits && chars_written < orig_size) {
+     ^~~~~
+huffman.c:753:5: warning: data definition has no type or storage class
+     fclose(out);
+     ^~~~~~
+huffman.c:753:5: warning: type defaults to 'int' in declaration of 'fclose' [-Wimplicit-int]
+huffman.c:753:5: warning: parameter names (without types) in function declaration
+huffman.c:754:5: warning: data definition has no type or storage class
+     br_destroy(cbr);
+     ^~~~~~~~~~
+huffman.c:754:5: warning: type defaults to 'int' in declaration of 'br_destroy' [-Wimplicit-int]
+huffman.c:754:5: warning: parameter names (without types) in function declaration
+huffman.c:754:5: error: conflicting types for 'br_destroy'
+huffman.c:365:6: note: previous definition of 'br_destroy' was here
+ void br_destroy(BitReader* br) {
+      ^~~~~~~~~~
+huffman.c:755:5: warning: data definition has no type or storage class
+     fclose(tmpc);
+     ^~~~~~
+huffman.c:755:5: warning: type defaults to 'int' in declaration of 'fclose' [-Wimplicit-int]
+huffman.c:755:5: warning: parameter names (without types) in function declaration
+huffman.c:756:5: warning: data definition has no type or storage class
+     destroy_tree(root);
+     ^~~~~~~~~~~~
+huffman.c:756:5: warning: type defaults to 'int' in declaration of 'destroy_tree' [-Wimplicit-int]
+huffman.c:756:5: warning: parameter names (without types) in function declaration
+huffman.c:756:5: error: conflicting types for 'destroy_tree'
+huffman.c:171:6: note: previous definition of 'destroy_tree' was here
+ void destroy_tree(Node* root) {
+      ^~~~~~~~~~~~
+huffman.c:757:5: warning: data definition has no type or storage class
+     fclose(in);
+     ^~~~~~
+huffman.c:757:5: warning: type defaults to 'int' in declaration of 'fclose' [-Wimplicit-int]
+huffman.c:757:5: warning: parameter names (without types) in function declaration
+huffman.c:759:12: error: expected declaration specifiers or '...' before string constant
+     printf("Decompressed '%s' -> '%s' (original %llu bytes)\n",
+            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+huffman.c:760:9: error: unknown type name 'inpath'
+         inpath, outpath, (unsigned long long)orig_size);
+         ^~~~~~
+huffman.c:760:17: error: expected declaration specifiers or '...' before 'outpath'
+         inpath, outpath, (unsigned long long)orig_size);
+                 ^~~~~~~
+huffman.c:760:26: error: expected declaration specifiers or '...' before '(' token
+         inpath, outpath, (unsigned long long)orig_size);
+                          ^
+huffman.c:761:5: error: expected identifier or '(' before 'return'
+     return 0;
+     ^~~~~~
+huffman.c:762:1: error: expected identifier or '(' before '}' token
+ }
+ ^
+huffman.c: In function 'debug_decompress_file':
+huffman.c:849:13: error: expected declaration or statement at end of input
+             destroy_tree(root);
+             ^~~~~~~~~~~~
+huffman.c:849:13: error: expected declaration or statement at end of input
+huffman.c:849:13: error: expected declaration or statement at end of input
+PS D:\zip file> 
